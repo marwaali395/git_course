@@ -1,2 +1,2 @@
-# git_course
+# Git_Course
 elzero git course
